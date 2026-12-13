@@ -7,18 +7,39 @@ test("should identify right angle (90°)", () => {
 // REPLACE the comments with the tests
 // make your test descriptions as clear and readable as possible
 
-// Case 2: Identify Acute Angles:
-// When the angle is less than 90 degrees,
-// Then the function should return "Acute angle"
+const right = getAngleType(90);
 
-// Case 3: Identify Obtuse Angles:
-// When the angle is greater than 90 degrees and less than 180 degrees,
-// Then the function should return "Obtuse angle"
+//console.log(right);
 
-// Case 4: Identify Straight Angles:
-// When the angle is exactly 180 degrees,
-// Then the function should return "Straight angle"
+const acute = getAngleType(45);
 
-// Case 5: Identify Reflex Angles:
-// When the angle is greater than 180 degrees and less than 360 degrees,
-// Then the function should return "Reflex angle"
+//console.log(acute);
+test("should identify acute angle (50°)", () => {
+  expect(getAngleType(50)).toEqual("Acute angle");
+});
+//
+
+const obtuse = getAngleType(120);
+
+//console.log(obtuse);
+test("should identify obtuse angle (130°)", () => {
+  expect(getAngleType(130)).toEqual("Obtuse Angle");
+});
+
+//
+
+const straightAngle = getAngleType(180);
+
+//console.log(straightAngle);
+test("should identify straight angle (180°)", () => {
+  expect(getAngleType(180)).toEqual("Straight Angle");
+});
+
+//
+
+const reflexAngle = getAngleType(220);
+
+//console.log(reflexAngle);
+test("should identify reflex angle (230°)", () => {
+  expect(getAngleType(230)).toEqual("Reflex Angle");
+});
